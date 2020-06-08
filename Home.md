@@ -2,7 +2,6 @@ Welcome to the Com.ArmatSoftware.Code.Engine wiki!
 
 Quick ramp-up code for you!
 
-`
 using System;
 using ArmatSoftware.Code.Engine.Compiler.Base;
 using ArmatSoftware.Code.Engine.Compiler.CSharp;
@@ -48,4 +47,3 @@ namespace Code.Engine.Test
 		}
 	}
 }
-`
